@@ -2,15 +2,15 @@
 
 This file is the handoff checklist for publishing the cleaned OSS build and completing the OpenAI Codex for Open Source application.
 
-## 1. Create The GitHub Repository
+## 1. GitHub Repository
 
-Open this URL in the logged-in Chrome browser:
+Repository created:
 
 ```text
-https://github.com/new?name=goodhr-oss-public&description=Open-source%20Chrome%20extension%20for%20HR%20candidate%20screening%20workflows&visibility=public
+https://github.com/Linchawla/goodhr-oss-public
 ```
 
-Use these settings:
+Created settings:
 
 - Repository name: `goodhr-oss-public`
 - Description: `Open-source Chrome extension for HR candidate screening workflows`
@@ -19,18 +19,12 @@ Use these settings:
 - .gitignore: Do not add
 - License: Do not add
 
-After clicking "Create repository", copy the final repository URL. It should look like:
-
-```text
-https://github.com/<your-github-username>/goodhr-oss-public
-```
-
 ## 2. Push The Local Repository
 
-After the empty GitHub repository exists, run this from the project folder:
+Remote already configured and pushed:
 
 ```bash
-git remote add origin https://github.com/<your-github-username>/goodhr-oss-public.git
+git remote add origin https://github.com/Linchawla/goodhr-oss-public.git
 git branch -M main
 git push -u origin main
 ```
@@ -56,12 +50,14 @@ Recommended answers:
 
 ### GitHub Username
 
-Use the username from the new repository URL.
+```text
+Linchawla
+```
 
 ### Repository URL
 
 ```text
-https://github.com/<your-github-username>/goodhr-oss-public
+https://github.com/Linchawla/goodhr-oss-public
 ```
 
 ### Maintainer Role

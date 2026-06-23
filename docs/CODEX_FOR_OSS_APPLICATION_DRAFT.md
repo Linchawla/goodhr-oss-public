@@ -1,6 +1,6 @@
 # Codex For OSS Application Draft
 
-Use this draft for the OpenAI Codex for Open Source application after the GitHub repository URL is created.
+Use this draft for the OpenAI Codex for Open Source application.
 
 ## Recommended Project
 
@@ -8,7 +8,7 @@ GoodHR Assistant
 
 ## Repository URL
 
-TODO: paste the GitHub repository URL after publishing the cleaned public repository.
+https://github.com/Linchawla/goodhr-oss-public
 
 ## Maintainer Role
 
