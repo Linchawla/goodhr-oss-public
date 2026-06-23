@@ -9,3 +9,4 @@ counter.json
 *.zip
 *.crx
 *.pem
+.tmp-gh/
