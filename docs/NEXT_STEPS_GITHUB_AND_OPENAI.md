@@ -37,6 +37,13 @@ git push -u origin main
 
 If GitHub asks for authentication, use the same logged-in GitHub account or a GitHub personal access token with repository push access.
 
+Prepared local paths:
+
+- Project folder: `/Users/langlixiaobaitiao/Documents/goodhr-oss-public`
+- Clean publish archive: `/Users/langlixiaobaitiao/Documents/goodhr-oss-public.zip`
+
+The Git push route is preferred because it preserves commit history. The zip archive is a clean fallback package if you need to inspect or upload the files manually.
+
 ## 3. OpenAI Application Fields
 
 Application URL:
