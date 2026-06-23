@@ -1,0 +1,11 @@
+.DS_Store
+*.log
+node_modules/
+dist/
+build/
+api/
+user.json
+counter.json
+*.zip
+*.crx
+*.pem
